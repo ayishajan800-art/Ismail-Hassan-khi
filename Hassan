@@ -1,0 +1,8 @@
+# لومړی downloads فولډر کې لاړ شه
+cd ~/downloads
+
+# Repo کلون کړه
+git clone https://github.com/ayishajan800-art/Ismail-Hassan-khil.git
+
+# Repo فولډر ته لاړ شه
+cd Ismail-Hassan-khil
